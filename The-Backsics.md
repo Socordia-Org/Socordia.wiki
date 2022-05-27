@@ -94,3 +94,5 @@ switch element {
 # Functions
 
 # Structs
+
+## Implementations
