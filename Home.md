@@ -1,1 +1,1 @@
-Welcome to the Backlang wiki!
+Moved [Here](https://www.backlang.org/#/docs)
