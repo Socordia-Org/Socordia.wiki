@@ -1,1 +1,1 @@
-Moved [Here](https://www.backlang.org/#/docs)
+Moved [Here](https://www.backlang.org/#/learn)
